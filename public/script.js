@@ -10,9 +10,9 @@
  */
 const SITE_CONFIG = {
   brandName: "CÔ LOAN DẠY TOÁN",
-  hotlineDisplay: "0900.000.000",
-  hotlineRaw: "0900000000",
-  zaloPhone: "0900000000",
+  hotlineDisplay: "0856.876.713",
+  hotlineRaw: "0856876713",
+  zaloPhone: "0856876713",
 
   // Dán link YouTube Embed khi Cô Loan có video giảng mẫu (VD: "https://www.youtube.com/embed/<VIDEO_ID>?autoplay=1&rel=0")
   // Khi để trống "", bấm vào khung Demo 9:16 sẽ mở hộp thoại xem trước phương pháp 4 bước HIỂU - LÀM - RÈN - TIẾN BỘ.
